@@ -8,6 +8,7 @@ All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.
 
 - Pin MartyGraphics to `8d1ab5e` and document the gearbox repair and development benchmark.
 - Require a changelog entry for user-facing pull requests.
+- Update the bundled examples for the engine?s weight placement and subject framing checks.
 
 ## [0.2.0] - 2026-11-11
 
