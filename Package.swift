@@ -15,7 +15,7 @@ let package = Package(
         .executable(name: "marty", targets: ["marty"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/morrowdock/martygraphics.git", revision: "38f3863d5ed27c94fccf44b5f117a43938b79455"),
+        .package(url: "https://github.com/morrowdock/martygraphics.git", revision: "8d1ab5e7982e059f1f675514968a5c732a1f7e6c"),
     ],
     targets: [
         .target(name: "MartyEngine", dependencies: [.product(name: "MartyGraphics", package: "martygraphics")]),

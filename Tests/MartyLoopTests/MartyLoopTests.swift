@@ -1944,7 +1944,8 @@ final class MartyLoopTests: XCTestCase {
         let report = try MartyEngine(outputRoot: nil).check(document: hidden, ref: nil, components: [], strict: true)
         let repair = try XCTUnwrap(MartyPrompts.anchorLines(MartyLoop.anchorIssues(report)))
         XCTAssertTrue(repair.contains("Label, pointer and arrow issues the engine refused: 2 issues") && repair.contains("apply a suggestion exactly"), repair)
-        XCTAssertTrue(repair.contains(#"set its "at" to exactly {"offset":[5.412,-2.381,53.055],"part":"shaft.shaft"}"#), repair)
+        // The newer engine checks a different visible point on the shaft for both views.
+        XCTAssertTrue(repair.contains(#"set its "at" to exactly {"offset":[5.38,-2.46,53.611],"part":"shaft.shaft"}"#), repair)
         XCTAssertTrue(repair.contains("Engine: Label lShaft (step 1) is hidden behind shaft.upperBearing"), repair)
         XCTAssertEqual(MartyPrompts.shortJSON(["b": [1.0, -0.0004, 2.5], "a": "x\"y", "c": true]), #"{"a":"x\"y","b":[1,0,2.5],"c":true}"#)
         // No suggestion: for a hidden or framing cause, the three ways out of it.

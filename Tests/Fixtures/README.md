@@ -2,7 +2,7 @@
 
 These five documents are copied unchanged from the MartyGraphics example models
 (`Examples/Solid3D/Sources/MartySolid3D/Models/`, unchanged from 76104dea through the current pin
-38f3863d5ed27c94fccf44b5f117a43938b79455), Apache-2.0, original synthetic teaching models.
+8d1ab5e7982e059f1f675514968a5c732a1f7e6c), Apache-2.0, original synthetic teaching models.
 
 `lessons/rotation.lesson.json` and `lessons/rotation.statements.ndjson` are copied unchanged
 from the engine's `docs/fixtures/v1/` at 31a47ba141a208eaf76b38fc9df5cecc7703487e (Apache-2.0,
