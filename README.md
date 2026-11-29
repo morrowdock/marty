@@ -1,22 +1,27 @@
 # Marty
 
-The first robot-joint gearbox could not turn. The model gave its first stage a
+The first robot-joint gearbox could not turn. Claude Haiku 5.5 gave its first stage a
 20-tooth sun, three 18-tooth planets and a 56-tooth ring.
 MartyGraphics refused the assembly with `constraint.gearMesh.phase` on
-`ring1`. The sum of the sun and ring tooth counts was 76, so the three
-equally spaced planets could not mesh with both gears.
+`ring1`. The sum of the sun and ring tooth counts was 76, and 76 is not divisible by 3.
+The three equally spaced planets could not mesh with both gears.
 
 On the second try, the model used a 24-tooth sun and a 60-tooth ring and
 moved the planets to the new center distance. The checker accepted the repair.
-[First attempt](https://github.com/morrowdock/martygraphics/blob/8d1ab5e7982e059f1f675514968a5c732a1f7e6c/docs/assets/from-a-prompt/robot-joint/attempt-1-refused.json) ?
-[Repaired assembly](https://github.com/morrowdock/martygraphics/blob/8d1ab5e7982e059f1f675514968a5c732a1f7e6c/docs/assets/from-a-prompt/robot-joint/attempt-2-accepted.json) ?
+[First attempt](https://github.com/morrowdock/martygraphics/blob/8d1ab5e7982e059f1f675514968a5c732a1f7e6c/docs/assets/from-a-prompt/robot-joint/attempt-1-refused.json) ·
+[Repaired assembly](https://github.com/morrowdock/martygraphics/blob/8d1ab5e7982e059f1f675514968a5c732a1f7e6c/docs/assets/from-a-prompt/robot-joint/attempt-2-accepted.json) ·
 [Check receipt](https://github.com/morrowdock/martygraphics/blob/8d1ab5e7982e059f1f675514968a5c732a1f7e6c/docs/assets/from-a-prompt/robot-joint/provenance.json)
 
-Marty uses that check-and-repair loop to turn learning questions into 3D
-lessons. In the published Solid 3D benchmark, Claude Haiku 5.5 got 40 of 40
-in-scope questions accepted within three repairs, but only 29 of 40 were
-fully correct in mechanics, and 4 of 50 explanations had a critical error.
-[Benchmark results](https://github.com/morrowdock/martygraphics/blob/8d1ab5e7982e059f1f675514968a5c732a1f7e6c/evals/dev-authoring/RESULTS.md#starting-point-the-public-benchmark-summary)
+The gearbox and benchmark came from a bare `claude -p` harness using
+MartyGraphics engine revision `17396a2`, without Marty. The 50-question
+test used a development set with no held-out questions. Across the
+40 in-scope questions, Claude Haiku 5.5 got 40 of 40 accepted within three
+repairs, but only 29 of 40 were fully correct in mechanics, and 4 of 50
+explanations had a critical error.
+[Gearbox and benchmark evidence](https://github.com/morrowdock/martygraphics/blob/8d1ab5e7982e059f1f675514968a5c732a1f7e6c/docs/SHOWCASE.md#from-a-prompt)
+
+Marty uses that same check-and-repair loop to turn learning questions into 3D
+lessons.
 
 ## Build and run
 

@@ -6,7 +6,7 @@ import MartyGraphics
 /// The engine commit Marty is built against. A test checks that Package.resolved names the same commit.
 public enum MartyPin {
     public static let engineRepository = "https://github.com/morrowdock/martygraphics"
-    public static let engineRevision = "38f3863d5ed27c94fccf44b5f117a43938b79455"
+    public static let engineRevision = "8d1ab5e7982e059f1f675514968a5c732a1f7e6c"
 }
 
 /// Every input Marty accepts has a bound. Inputs over a bound are refused before they are parsed.
